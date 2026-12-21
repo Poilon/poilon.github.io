@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-145 -120 310 262" width="620" height="524">
+  <title>Le Café des Fleurs, à l’angle de la rue du Lycée et de la rue Léon Bourgeois</title>
+  <desc>Plan du centre de Châlons-en-Champagne. Tracé des voies d’après les données © les contributeurs d’OpenStreetMap, sous licence ODbL.</desc>
+  <defs>
+    <path id="bourgeois" d="M22 40Q19 27 25 1L70 -132"/>
+    <path id="lycee" d="M-95 -119L-78 -101L-58 -72L-23 -31L-8 -18"/>
+    <g id="tree" stroke="#1b4333" stroke-linecap="round" stroke-width=".92">
+      <path d="M0 0C-12 0-5-15-1-16c5-2 12 16 1 16Z" fill="#b9ca89"/>
+      <path d="M0 4V-9M0 -3l3 -4M0 -5l-3 -3" fill="none"/>
+    </g>
+    <g id="spire">
+      <path d="M-4 0v-23L0 -43l4 20V0Z" fill="#fff9ee"/>
+      <path d="M-5 -23 0 -43 5 -23Z" fill="#1b4333"/>
+      <path d="M-2 -15v-5m4 5v-5M-4 -13h8M0 -6v-4"/>
+    </g>
+  </defs>
+  <path fill="#f3e5cd" d="M-145 -120H165V142H-145Z"/>
+  <path d="M-94 -5 -63 -10 -60 -2 -32 -9 -27 10 -15 4 -14 24 6 30 9 59 -39 78 -58 81 -91 32Z" fill="#d9dfb6"/>
+  <path d="M-170 -44 -78 94Q-71 106-54 123L-10 164" stroke="#a5cecc" stroke-width="15" fill="none"/>
+  <g stroke="#fff9ee" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <g stroke-width="7">
+      <path d="M-157 -40 -90 -114 -51 -146M-78 -101 -94 -17 -89 0M-175 -79 -152 -45 -62 88Q-57 96-43 99L9 84 19 78M-171 -32 -92 96Q-87 105-75 107L-55 96M-56 104 3 162M-115 131 -75 107M-77 108 -26 165"/>
+      <path d="M-38 -158 15 -97 49 -71 162 11 169 33M155 37 175 110 190 139M43 114 167 82M59 165 175 110"/>
+      <path d="M-29 -62 -41 -53M5 -41 22 -24 32 -20M-89 0 -68 -5 -73 -17M-177 27 -143 14"/>
+    </g>
+    <path stroke-width="14" d="M-121 -155 -78 -101 -58 -72 -22 -30Q15 1 25 1M39 69 189 29"/>
+    <g stroke-width="18">
+      <path d="M26 61 22 40Q19 27 25 1L70 -132M33 82 43 114 59 165"/>
+      <circle cx="28" cy="72" r="11"/>
+    </g>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="8.5" letter-spacing=".15" fill="#405846" text-anchor="middle">
+    <text dy="3"><textPath href="#bourgeois" startOffset="55%">Rue Léon Bourgeois</textPath></text>
+    <text dy="3"><textPath href="#lycee" startOffset="54%">Rue du Lycée</textPath></text>
+    <text transform="translate(101 55) rotate(-15)" y="2.8">Rue Grande Étape</text>
+    <text transform="translate(105 -26) rotate(34.5)" y="1.8" font-size="6.8">Rue Joseph Servas</text>
+    <text transform="translate(-116 39) rotate(55)" fill="#225f60" font-style="italic" y="2.5">Le Mau</text>
+    <text transform="translate(107 98) rotate(-14)" font-size="6.5" y="2">Rue Martin Akakia</text>
+  </g>
+  <use href="#tree" x="-76" y="22"/>
+  <use href="#tree" x="-85" y="16"/>
+  <use href="#tree" x="-11" y="46"/>
+  <use href="#tree" x="-101" y="116"/>
+  <use href="#tree" x="48" y="91"/>
+  <use href="#tree" x="59" y="85"/>
+  <use href="#tree" x="81" y="-66"/>
+  <use href="#tree" x="73" y="-73"/>
+  <use href="#tree" x="-28" y="-97"/>
+  <g transform="translate(-41 50)" stroke="#1b4333" stroke-width="1" stroke-linejoin="round" fill="none">
+    <path d="M-12 -14 0 -25 12 -14V0H-12Z" fill="#fff9ee"/>
+    <path d="M-12 -11 0 -22 12 -11M0 0v-6m-4 6v-6q4-7 8 0v6" />
+    <circle cy="-14" r="3.3" fill="#ffb6c3"/>
+    <use href="#spire" x="-12"/>
+    <use href="#spire" x="12"/>
+    <path d="M-20 1H20"/>
+  </g>
+  <text x="-41" y="63" text-anchor="middle" fill="#1b4333" font-family="Georgia, serif" font-style="italic" font-size="8">Notre-Dame-en-Vaux</text>
+  <g stroke="#1b4333" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 4C-22-29 1-39 10-39S42-29 10 4Z" fill="#ffb6c3"/>
+    <path d="M10-26C5-37-4-27 10-17 24-27 15-37 10-26Z" fill="#1b4333"/>
+    <path d="M65 6Q45 18 18 6m5 7-5-7 9-2" fill="none"/>
+  </g>
+  <g fill="#1b4333" font-family="Georgia, serif" text-anchor="middle">
+    <text x="96" y="6" font-size="17">Café des</text>
+    <text x="100" y="25" font-size="21" font-style="italic">Fleurs</text>
+  </g>
+</svg>
