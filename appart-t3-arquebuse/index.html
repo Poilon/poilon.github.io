@@ -84,7 +84,7 @@ document.querySelectorAll("a[data-pdf]").forEach(link=>{
   });
 });
 
-const depart={prix:85000,loyer:770,cc:false,travaux:15000,apport:0,ann:25,taux:3.9,ass:.30,dossier:1000,garantie:1500,courtage:0,acte:1252.595,tf:880,copro:80,recup:50,pno:180,cfe:350,compta:360,vac:5,maint:4,gestion:0,autres:0,taeg:false};
+const depart={prix:85000,loyer:770,cc:true,travaux:15000,apport:0,ann:25,taux:3.9,ass:.30,dossier:1000,garantie:1500,courtage:0,acte:1252.595,tf:880,copro:80,recup:50,pno:180,cfe:350,compta:360,vac:5,maint:4,gestion:0,autres:0,taeg:false};
 function notaire(p,k){
  const em= Math.min(p,6500)*.03870+Math.min(Math.max(0,p-6500),10500)*.01596+Math.min(Math.max(p-17000,0),43000)*.01064+Math.max(0,p-60000)*.00799;
  return .063185*p+Math.max(15,.001*p)+1.2*em+k;
